@@ -1,8 +1,10 @@
-# GridWatcher v0.3
+GridWatcher v0.3
 
 An AC grid monitor that watches mains power fluctuations and tries to predict blackouts 20 to 60 seconds before the power actually cuts out, sending an alert over 4G LTE. Built for **Hack Club Fallen** (Maker Faire Shenzhen, Dec 2026).
 
-![GridWatcher 3D Top Render](docs/pcb_render_top.jpg)
+3D Top Render <img width="1145" height="732" alt="image" src="https://github.com/user-attachments/assets/b62183c7-7223-4b8e-a003-e7ff406bfaf0" />
+
+
 
 **Author:** Kyle Mason Richter (`@fuelled` on Hack Club Slack / `kylerichter36-coder` on GitHub)  
 **BOM:** [bom.csv](bom.csv)  
@@ -32,7 +34,8 @@ Most power monitors only tell you *after* the power is already gone. Before a gr
 
 The board is a 2-layer PCB (113.40 x 69.22 mm) that fits inside a 3D-printed wall case.
 
-![3D CAD Assembly Model](docs/3d_cad_assembly.png)
+3D CAD Assembly Model <img width="1341" height="887" alt="image" src="https://github.com/user-attachments/assets/18cbd0f0-b088-4748-8541-7989cb528141" />
+
 
 ### Schematic
 
