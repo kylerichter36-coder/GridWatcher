@@ -59,11 +59,11 @@ All the parts, links, and prices are in [bom.csv](bom.csv).
 
 ---
 
-## Firmware Plan
+## Firmware & Existing Code
 
-I can't actually code or test the real firmware yet because I don't have the physical board in front of me, and I can't do anything until I see the board and prove the hardware works first.
+I already have some of the code written, including the FreeRTOS task skeleton in [firmware/firmware.ino](firmware/firmware.ino), the compiled Random Forest model in [firmware/grid_model.h](firmware/grid_model.h), and the Python ML trainer in [windows_trainer/](windows_trainer/).
 
-There is a basic skeleton in [firmware/firmware.ino](firmware/firmware.ino) and the decision tree header in [firmware/grid_model.h](firmware/grid_model.h), but once I have the board on my desk and verify the power rails and signals with the oscilloscope, here is how I plan to code it:
+I can't finish or test the hardware-level firmware yet because I don't have the physical board in front of me, and I can't do anything until I see the board and prove the hardware works first. Once I have it on my desk and check the power rails and signals with the oscilloscope, here is how I plan to finish coding it:
 
 * **FreeRTOS tasks:** I'll split the code into separate tasks on the ESP32-S3 so reading the power chip, running the prediction math, and talking to the 4G modem don't block each other.
 * **BL0939 metering (UART):** Read RMS voltage, current, and line frequency over UART and calibrate the values against a multimeter.
