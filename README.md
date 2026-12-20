@@ -53,12 +53,12 @@ All the parts, links, and prices are in [bom.csv](bom.csv).
 
 | Category | Description | Sourcing | Cost (USD) | Cost (ZAR) |
 | :--- | :--- | :--- | :---: | :---: |
-| **JLCPCB SMT Order** | 2 Assembled PCBAs (Top SMT) + 5 Bare 2-Layer PCBs + Courier Delivery | JLCPCB | $327.85 | R 5,901.30 |
-| **Micro Robotics Order** | Hi-Link 10W SMPS (x2), 275V Varistors (x2 pk), 1A Glass Fuses, RAM Delivery | Micro Robotics SA | $20.40 | R 366.85 |
-| **LCSC Consolidated** | ZMPT101B Transformers (x2), 5x20mm PCB Clips (x4), JST Header (x2) | LCSC (Combined) | $3.43 | R 61.74 |
+| **JLCPCB SMT Order** | 2 Assembled PCBAs (Top SMT) + 5 Bare 2-Layer PCBs + Courier Delivery | JLCPCB | $331.35 | R 5,964.30 |
+| **Micro Robotics Order** | Hi-Link 10W SMPS (x2), 1A Glass Fuses, RAM Delivery | Micro Robotics SA | $19.29 | R 347.22 |
+| **LCSC Consolidated** | ZMPT101K Transformers (x2), 10D471K Varistors (x2), Eaton 5x20mm PCB Clips (x4), JST Header (x2) | LCSC (Combined) | $6.42 | R 115.56 |
 | **Diagnostic Tool** | FNIRSI DSO153 Pocket Mini-Oscilloscope (Takealot SA) | Takealot | $65.30 | R 1,175.00 |
 | **Self-Owned ($0)** | 1S 3.7V Li-ion battery, 3D printed enclosure, pogo jig, soldering tools | Reused | $0.00 | R 0.00 |
-| **Total Project Funding** | **Hack Club Grant Funding Request** | **HCB Card** | **$416.98** | **R 7,504.89** |
+| **Total Project Funding** | **Hack Club Grant Funding Request** | **HCB Card** | **$422.36** | **R 7,602.48** |
 
 ---
 

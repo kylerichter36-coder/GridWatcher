@@ -11,23 +11,23 @@ Item,Designator,Description,Qty,Category / Sourcing,Unit Price (USD),Total (USD)
 10,"Q1, Q2",onsemi BSS138 N-Channel 50V 0.22A SOT-23 MOSFETs,8,JLCPCB SMT (Extended),0.07,0.56,https://www.lcsc.com/search?q=C52895
 11,L1,MetalLions MSRH74-100MT 10uH Shielded Power Inductor 7.3x7.3mm,3,JLCPCB SMT (Extended),0.18,0.55,https://www.lcsc.com/search?q=C915310
 12,U4,Silergy SY8089A1AAC 2A Synchronous Step-Down Buck Converter,6,JLCPCB SMT (Extended),0.09,0.52,https://www.lcsc.com/search?q=C479074
-13,L2,Littelfuse / Bourne SMAJ18CA Bidirectional TVS Diode,6,JLCPCB SMT (Extended),0.06,0.37,https://www.lcsc.com/search?q=C514088
+13,L2,Bourns SRN4018-2R2M 2.2uH 2.9A Shielded Power Inductor 4x4mm,6,JLCPCB SMT (Extended),0.35,2.08,https://www.lcsc.com/search?q=C913207
 14,C1,Honor Elec RVT1C471M0810 470uF 16V SMD Electrolytic Cap 8x10.5mm,5,JLCPCB SMT (Extended),0.07,0.33,https://www.lcsc.com/search?q=C3341
 15,C2,Honor Elec RVT1E101M0607 100uF 25V SMD Electrolytic Cap 6.3x7.7mm,5,JLCPCB SMT (Extended),0.04,0.18,https://www.lcsc.com/search?q=C3338
-16,"R4, R5",Yageo 470k 1% 1206 High-Voltage Potential Divider Resistors,15,JLCPCB SMT (Extended),0.01,0.11,https://www.lcsc.com/search?q=C17997
-17,R2,Uniroyal 200 ohm 1% 0805 Current Sense Resistor,20,JLCPCB SMT (Basic),0.01,0.14,https://www.lcsc.com/search?q=C17540
-18,R12,Uniroyal 56.2k ohm 1% 0603 Precision Resistor,20,JLCPCB SMT (Extended),0.002,0.04,https://www.lcsc.com/search?q=C23080
+16,"R4, R5",Yageo RT1206BRD07412KL 412k ohm 0.1% 1206 High-Voltage Divider Resistors,15,JLCPCB SMT (Extended),0.08,1.15,https://www.lcsc.com/search?q=C870725
+17,R2,Yageo RT0805BRD07200RL 200 ohm 0.1% 0805 Precision Resistor,20,JLCPCB SMT (Extended),0.05,0.90,https://www.lcsc.com/search?q=C865287
+18,R12,Yageo RC0603FR-0745K3L 45.3k ohm 1% 0603 Precision Resistor,20,JLCPCB SMT (Extended),0.002,0.03,https://www.lcsc.com/search?q=C245971
 19,Passives Array,"Decoupling Caps, Resistors, Schottky D1, Status LEDs",~200,JLCPCB SMT (Basic),0.02,4.43,https://jlcpcb.com/parts
 20,JLCPCB Setup,"SMT Stencil, Base Engineering, and 18 Extended Feeder Fees",1,JLCPCB Manufacturing,93.74,93.74,https://jlcpcb.com/smt-assembly
 21,Bare PCBs,5x 2-Layer 113.4x69.2mm FR-4 1.6mm OSP Finish Boards,5,JLCPCB Fabrication,11.96,59.82,https://jlcpcb.com
 22,JLCPCB Shipping,JLCPCB Express Courier Delivery (0.79 kg DHL/FedEx to SA),1,JLCPCB Logistics,38.66,38.66,https://jlcpcb.com
 23,U1,Hi-Link HLK-10M05 10W (5V 2A) AC-DC Module (Micro Robotics),2,Micro Robotics (SA),4.95,9.90,https://www.robotics.org.za/HLK-10M05
-24,RV1,Varistor MOV 275VAC 350VDC 5mm Pitch 4-Pk (Micro Robotics 5D431),2,Micro Robotics (SA),0.56,1.11,https://www.robotics.org.za/5D431
+24,RV1,Ruilong 10D471K 300VAC 10mm Disc Varistor P7.5mm (C8760),2,LCSC Electronics,0.08,0.16,https://www.lcsc.com/search?q=C8760
 25,F1,Glass Fuses 1A 250V 20mm 4-Pack (Micro Robotics FUSE20-1A),1,Micro Robotics (SA),0.17,0.17,https://www.robotics.org.za/FUSE20-1A
 26,Delivery (SA),Micro Robotics National Flat-Rate Courier + 15% VAT,1,Micro Robotics (SA),9.22,9.22,https://www.robotics.org.za/
-27,TR1,Zhe Ming Lang Xi ZMPT101B 2mA:2mA 1:1 Voltage Transformer (C111858),2,LCSC Electronics,1.01,2.03,https://www.lcsc.com/product-detail/Voltage-Transformers_ZHE-MING-LANG-XI-ZMPT101B_C111858.html
-28,F1 Clips,5x20mm PCB Through-Hole Fuse Clips (LCSC C3130 / XFCN),4,LCSC Electronics,0.10,0.40,https://www.lcsc.com/product-detail/_C3130.html
-29,J1,JST-PH 2.0mm 2-Pin Battery Receptacle Male Right-Angle (C131337),2,LCSC Electronics,0.50,1.00,https://www.lcsc.com/product-detail/XH-Connectors_JST-Sales-America_S2B-PH-K-S-LF-SN_C131337.html
+27,TR1,Zhe Ming Lang Xi ZMPT101K 2mA:2mA 1:1 Voltage Transformer (C3034722),2,LCSC Electronics,0.97,1.94,https://www.lcsc.com/search?q=C3034722
+28,F1 Clips,Eaton BK/1A5601-01 5x20mm PCB Fuse Clip (C3206715),4,LCSC Electronics,1.06,4.24,https://www.lcsc.com/search?q=C3206715
+29,J1,JST PH 2.0mm 2-Pin Male Right-Angle Header S2B-PH-K-S(LF)(SN) (C173752),2,LCSC Electronics,0.04,0.08,https://www.lcsc.com/search?q=C173752
 30,LCSC Shipping,Consolidated Shipping with open JLCPCB DHL parcel,1,LCSC Logistics,0.00,0.00,https://www.lcsc.com/
 31,Diagnostic Tool,FNIRSI DSO153 Pocket Mini-Oscilloscope & Signal Generator,1,Takealot (SA),65.30,65.30,https://www.takealot.com/fnirsi-dso153-mini-oscilloscope-signal-generator-with-oscillosc/PLID95593848
 32,Battery,1S 3.7V 2000mAh Li-ion Battery Pack with JST-PH Connector,1,Self-Owned ($0.00),0.00,0.00,https://www.adafruit.com/product/2011

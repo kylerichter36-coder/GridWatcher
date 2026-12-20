@@ -48,15 +48,22 @@ All production outputs are located in this directory:
 
 1. **Through-Hole Parts (Manual Post-Assembly):**
    * `U1`: Hi-Link HLK-10M05 isolated AC-DC module (Micro Robotics SA)
-   * `TR1`: ZMPT101B / ZMPT101K precision 2mA:2mA voltage transformer (LCSC C111858)
-   * `RV1`: 275VAC metal oxide varistor (Micro Robotics 5D431 / 10D471K)
-   * `F1`: 5x20 mm PCB fuse clips (LCSC C3130) + 1A glass cartridge fuse (Micro Robotics FUSE20-1A)
-   * `J1`: JST-PH 2.0 mm right-angle 2-pin battery connector (LCSC C131337)
+   * `TR1`: ZMPT101K precision 2mA:2mA voltage transformer (LCSC C3034722)
+   * `RV1`: 10D471K 300VAC metal oxide varistor, 10 mm disc, 7.5 mm pitch (LCSC C8760)
+   * `F1`: Eaton BK/1A5601-01 5x20 mm PCB fuse clips (LCSC C3206715) + 1A glass cartridge fuse (Micro Robotics FUSE20-1A)
+   * `J1`: JST-PH 2.0 mm right-angle 2-pin header, S2B-PH-K-S(LF)(SN) (LCSC C173752)
 2. **SMT Pick-and-Place Feeder Codes:**
    * `Q1, Q2`: SOT-23 N-channel MOSFETs (`C52895` onsemi BSS138).
    * `J2`: Hinged Nano-SIM 6-pin socket (`C2963104` BOOMELE NANO SIM 6PIN).
    * `L1`: 10uH shielded power inductor 7.3x7.3 mm (`C915310` MetalLions MSRH74-100MT).
+   * `L2`: 2.2uH shielded power inductor, Bourns SRN4018 (`C913207` SRN4018-2R2M, 3A, 44 mΩ).
    * `C19`: 470uF 6.3V Case D 7343 low-ESR tantalum capacitor (`C7229`).
+   * `C4`: 33nF 50V X7R 0603 (`C106856` YAGEO CC0603KRX7R9BB333).
+   * `D3`: Blue 0805 status LED (`C2293` KENTO KT-0805B).
+   * `R2`: 200Ω 0.1% 0805 thin-film (`C865287` YAGEO RT0805BRD07200RL).
+   * `R4, R5`: 412kΩ 0.1% 1206 thin-film (`C870725` YAGEO RT1206BRD07412KL).
+   * `R6, R14, R15`: 4.7kΩ 1% 0603 (`C23162` UNI-ROYAL 0603WAF4701T5E).
+   * `R12`: 45.3kΩ 1% 0603 (`C245971` YAGEO RC0603FR-0745K3L).
    * `U4`: SOT-23-5 buck regulator requires 180° rotation offset in CPL relative to KiCad standard orientation.
    * `C2`: 100uF 25V 6.3x7.7 mm SMD aluminum electrolytic requires 0° CPL orientation to align cathode with GND pad.
 3. **Do Not Populate (DNP):**
